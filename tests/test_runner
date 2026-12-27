@@ -1,0 +1,10 @@
+import unittest; 
+
+if __name__ == '__main__':
+    suite = unittest.TestSuite()
+    loader = unittest.TestLoader()
+    suite.addTests(loader.loadTestsFromModule(TaxManagementModuleTest))
+    suite.addTests(loader.loadTestsFromModule(SimulationEngineTest))
+    suite.addTests(loader.loadTestsFromModule(ReportGeneratorTest))
+    runner = unittest.TextTestRunner()
+    result = runner.run(suite)
